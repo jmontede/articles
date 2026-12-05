@@ -2,13 +2,13 @@
 site_name = "Articles i documentació"
 site_description = "Articles, apunts, tutorials i documentació docent"
 site_url = "https://jmontede.github.io/articles/"
-repo_url = "https://github.com/jmontede/articles"
 docs_dir = "docs"
 site_dir = "site"
 site_author = "Joan M."
 copyright = "Copyright &copy; 2026 Joan M."
 
-# repo_name = "user/repo"
+# repo_name = "jmontede/articles"
+# repo_url = "https://github.com/jmontede/articles"
 # edit_uri = "edit/main/docs/"
 
 
