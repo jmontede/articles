@@ -1,2 +1,2 @@
 # articles
-Articles de prova per blog amb Jekyll
+Articles de classe per blog amb Jekyll
