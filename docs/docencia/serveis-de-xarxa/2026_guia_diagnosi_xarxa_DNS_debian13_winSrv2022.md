@@ -566,7 +566,8 @@ sudo ls -lah /var/cache/bind/
 
 **Fitxers de zona secundària del servidor Debian:** `/var/cache/bind/db.2smx.local` i `/var/cache/bind/db.172.16.X` (els noms exactes depenen de la configuració).
 
-Els fitxers secundaris els gestiona BIND9. **No els editis manualment.** Les modificacions de registres s'han de fer a Windows, al servidor primari.
+Els fitxers secundaris els gestiona BIND9. **No els editis manualment.** 
+Les modificacions de registres s'han de fer a Windows, al servidor primari.
 
 - [ ] Consulta els registres de BIND9:
 
@@ -692,7 +693,8 @@ Comprova que la ruta de la xarxa local és correcta i que la ruta per defecte, s
 Get-DnsClientServerAddress -AddressFamily IPv4
 ```
 
-En aquest escenari, Windows és el servidor DNS primari de la zona local. És habitual que utilitzi la seva pròpia IP (`172.16.X.2`) com a DNS. No configuris Debian com a únic DNS de la interfície del servidor Windows: Windows ha de poder consultar el seu propi servei DNS.
+En aquest escenari, Windows és el servidor DNS primari de la zona local. És habitual que utilitzi la seva pròpia IP (`172.16.X.2`) com a DNS. 
+No configuris Debian com a únic DNS de la interfície del servidor Windows: Windows ha de poder consultar el seu propi servei DNS.
 
 Si es vol comprovar la resolució abans que el servei DNS estigui operatiu, es pot consultar explícitament un altre servidor amb `Resolve-DnsName` i el paràmetre `-Server`.
 
@@ -807,7 +809,8 @@ Test-NetConnection 172.16.X.1 -Port 53
 
 Les transferències de zona utilitzen TCP 53. Les consultes DNS habituals utilitzen principalment UDP 53, però també poden utilitzar TCP 53.
 
-**Important:** habilitar les transferències no és el mateix que habilitar les notificacions. Les transferències permeten que Debian obtingui la zona; les notificacions avisen el secundari que hi ha canvis. Si les notificacions no estan configurades, el secundari encara pot detectar canvis mitjançant les comprovacions periòdiques SOA, però pot trigar més.
+**Important:** habilitar les transferències no és el mateix que habilitar les notificacions. Les transferències permeten que Debian obtingui la zona.
+Les notificacions avisen el secundari que hi ha canvis. Si les notificacions no estan configurades, el secundari encara pot detectar canvis mitjançant les comprovacions periòdiques SOA, però pot trigar més.
 
 ## B7. Reenviadors DNS de Windows
 
@@ -817,7 +820,8 @@ Les transferències de zona utilitzen TCP 53. Les consultes DNS habituals utilit
 Get-DnsServerForwarder
 ```
 
-Si Windows ha de resoldre dominis externs, comprova que té configurats reenviadors accessibles o una altra configuració de recursió adequada. La passarel·la del servidor Windows ha de permetre arribar-hi a través de Debian.
+Si Windows ha de resoldre dominis externs, comprova que té configurats reenviadors accessibles o una altra configuració de recursió adequada. 
+La passarel·la del servidor Windows ha de permetre arribar-hi a través de Debian.
 
 - [ ] Comprova la resolució externa directament contra Windows:
 
@@ -1027,8 +1031,8 @@ Un ping fallit no demostra necessàriament que un servidor estigui caigut: el ta
 
 ## D1. Diferència entre consulta directa i consulta inversa
 
-- **Directa:** nom DNS → adreça IP. Normalment consulta un registre `A` (IPv4) o `AAAA` (IPv6).
-- **Inversa:** adreça IP → nom DNS. Consulta un registre `PTR`.
+- **Directa:** nom DNS : adreça IP. Normalment consulta un registre `A` (IPv4) o `AAAA` (IPv6).
+- **Inversa:** adreça IP : nom DNS. Consulta un registre `PTR`.
 
 Quan s'indica un servidor DNS a la mateixa ordre, la consulta es dirigeix explícitament a aquell servidor. Això permet comparar el primari i el secundari sense dependre del DNS que tingui configurat el client.
 
@@ -1160,9 +1164,9 @@ Resolve-DnsName www.google.com -Server 172.16.X.2 -Type A
 
 ------------------------------------------------------------------------
 
-# E. DIAGNOSI RÀPIDA SEGONS EL SÍMPTOMA
+# E. DIAGNOSI RÀPIDA SEGONS EL PROBLEMA
 
-| Símptoma | Possibles causes | Primera comprovació |
+| Problema | Possibles causes | Primera comprovació |
 |---|---|---|
 | El client no rep IP | Kea aturat, interfície incorrecta, rang DHCP erroni o client en una xarxa diferent | `systemctl status kea-dhcp4-server` i `journalctl -u kea-dhcp4-server` al servidor Debian |
 | El client té IP però no passarel·la | Opció `routers` incorrecta a Kea | `ip route` al client Debian o `ipconfig /all` al client Windows |
@@ -1273,4 +1277,4 @@ Els canvis que has fet immediatament abans que aparegués el problema.
 
 ------------------------------------------------------------------------
 
-**Fi de la guia --- Laboratori SMX · Debian 13 / Windows Server 2022**
+**Fi de la Guia RA2 DNS --- 2n SMX · Debian 13 / Windows Server 2022**
