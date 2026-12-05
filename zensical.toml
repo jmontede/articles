@@ -11,10 +11,7 @@ copyright = "Copyright &copy; 2026 Joan M."
 # repo_name = "user/repo"
 # edit_uri = "edit/main/docs/"
 
-nav = [
-  { "Get started" = "index.md" },
-  { "Markdown in 5min" = "markdown.md" },
-]
+
 
 # extra_css = ["stylesheets/extra.css"]
 # extra_javascript = ["javascripts/extra.js"]
@@ -23,7 +20,7 @@ nav = [
 # variant = "classic"
 # custom_dir = "overrides"
 # favicon = "images/favicon.png"
-language = "en"
+language = "ca"
 features = [
   "announce.dismiss",
   # "content.action.edit",

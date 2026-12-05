@@ -16,6 +16,10 @@ Thumbs.db
 # Entorn virtual de Python
 .venv/
 
+# Memòria cau de Zensical
+.cache/
+.README.md.old
+
 # Lloc web generat per Zensical
 /site/
 # -----------------------------------------------
