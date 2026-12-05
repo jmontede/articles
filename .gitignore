@@ -1,5 +1,6 @@
 # Configuració local d'Obsidian ------------------
 .obsidian/
+.venv/
 
 # Fitxers temporals
 *.tmp
