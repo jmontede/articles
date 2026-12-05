@@ -1,6 +1,5 @@
 # Configuració local d'Obsidian ------------------
 .obsidian/
-.venv/
 
 # Fitxers temporals
 *.tmp
@@ -13,7 +12,14 @@ Thumbs.db
 
 # Resultat de la generació del web
 /site/
+
+# Entorn virtual de Python
+.venv/
+
+# Lloc web generat per Zensical
+/site/
 # -----------------------------------------------
+#
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[cod]
