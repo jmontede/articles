@@ -536,12 +536,12 @@ zone "X.16.172.in-addr.arpa" {
 
 **Atenció amb la zona inversa:** per a una xarxa `172.16.X.0/24`, el nom de zona inversa és `X.16.172.in-addr.arpa`. Per exemple, si `X=0`, és `0.16.172.in-addr.arpa`.
 
-Comprova:
-- `type secondary` a les dues zones.
-- `primaries` apunta a Windows (`172.16.X.2`).
-- Els noms de zona coincideixen exactament amb els de Windows.
-- Els fitxers secundaris són a `/var/cache/bind/`.
-- No hi ha definicions duplicades o antigues de les mateixes zones.
+- [ ] Comprova:
+- `type secondary` a les dues zones. 
+- `primaries` apunta a Windows (`172.16.X.2`). 
+- Els noms de zona coincideixen exactament amb els de Windows. 
+- Els fitxers secundaris són a `/var/cache/bind/`. 
+- No hi ha definicions duplicades o antigues de les mateixes zones. 
 
 - [ ] Valida la configuració:
 
