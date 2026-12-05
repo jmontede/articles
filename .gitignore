@@ -1,3 +1,18 @@
+# Configuració local d'Obsidian ------------------
+.obsidian/
+
+# Fitxers temporals
+*.tmp
+*.bak
+*~
+
+# Fitxers del sistema
+.DS_Store
+Thumbs.db
+
+# Resultat de la generació del web
+/site/
+# -----------------------------------------------
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[cod]
